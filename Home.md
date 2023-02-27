@@ -1,1 +1,116 @@
-Welcome to the tchap-product wiki!
+# Beta-test externe Cross-Signing
+
+# Objectifs du test
+
+Explication de la sauvegarde des clés et de la signature croisée
+
+### **La signature croisée**
+
+Précédemment, lorsqu’un nouvel appareil était introduit par un utilisateur, chacun de ses appareils existants allait demander une authentification (via emoji) avec ce nouvel appareil.
+
+La signature croisée va permettre d’authentifier ce nouvel appareil avec un seul appareil ayant déjà activé la signature croisée. Ce nouvel appareil sera alors accepté par tous les autres appareils avec signature croisée de l’utilisateur.
+
+Une fois mise en place, la signature croisée ne peut pas être supprimée.
+
+### **Sauvegarde sécurisée**
+
+La sauvegarde sécurisée est une zone de stockage sur le serveur qui conserve les clefs de chiffrement des messages.
+
+Cette sauvegarde est protégée par une clef de sécurité qui doit être sauvegardée par l’utilisateur à l’activation de la sauvegarde sécurisée. Cette clef ne pourra pas être fournie ultérieurement par la plateforme Tchap. Seul l’utilisateur est en mesure de la fournir. Il faut donc faire particulièrement attention à bien sauvegarder cette clef lors de l’activation initiale de la sauvegarde sécurisée.
+
+Si l’utilisateur a perdu tous ces appareils et ne les a pas à disposition, il pourra utiliser cette clef de sécurité pour restaurer ces messages sur un nouvel appareil.
+
+### Objectif de ce test
+
+L’objectif de ce test est de vérifier la bonne migration des clients de messagerie Tchap depuis une version sans signature croisée ni sauvegarde sécurisée vers la nouvelle version gérant ces nouvelles fonctionnalités. Le but est d’avoir, après mise à jour des clients, une messagerie fonctionnelle pour l’utilisateur et de vérifier que les nouvelles fonctionnalités sont activées.
+
+# Recommandation avant de tester : sauvegarde des clés
+
+Afin d’éviter toute perte de vos messages lors de cette phase de beta-test, il est impératif que vous commenciez par faire une sauvegarde de vos clefs de chiffrement pour pouvoir les refournir à votre client Tchap au besoin.
+
+# Test sur la beta Android 2.7.1
+
+Rappel pour accéder à la beta Android 
+
+- Sur la fiche Tchap dans le Google Play Store, aller dans “rejoindre la beta”
+- Installez Tchap v2.7.1 sur votre appareil.
+- Vérifiez la version de votre application en vous rendant dans le menu “Paramètres” en haut à gauche de l’écran puis en scrollant vers la partie “Aide et à propos”.
+
+
+<img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221583679-46785b46-5867-40be-9d8c-533dd4b579f3.jpg">
+
+La gestion de la signature croisée et de la sauvegarde sécurisée se trouve dans la rubrique “Paramètres/Sécurité et vie privée”. L'option de sauvegarde sécurisée n'est pas visible tant que la signature croisée n'est pas activée.
+
+
+<img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221583306-2d5007b3-b040-418c-8d39-174253bfbc1f.jpg">
+
+L’option de sauvegarde sécurisée n’est pas présente tant que la signature croisée n’est pas activée.
+
+### Activation de la signature croisée
+
+Tapez sur “Signature croisée” pour démarrer l’activation de la signature croisée. Le mot de passe de votre compte vous sera généralement demandé.
+
+L’option de sauvegarde sécurisée devient alors visible.
+
+
+<img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221583766-12ce9f1d-26d0-40e2-9ebc-e91dd57350cf.jpg">
+
+### Activation de la sauvegarde sécurisée
+
+C’est à ce moment que la clef de sécurité vous sera présentée. Vous devez la sauvegarder de votre côté de manière sécurisée.
+
+# Test sur la beta iOS 2.3.0
+
+Pour pouvoir installer la version TestFlight de Tchap, il est nécessaire d’installer d’abord l’application Apple TestFlight : [https://apps.apple.com/us/app/testflight/id899247664](https://apps.apple.com/us/app/testflight/id899247664)
+
+L’accès à la version beta se fait via TestFlight avec le lien suivant : [https://testflight.apple.com/join/1kphRbLz](https://testflight.apple.com/join/1kphRbLz)
+
+- Installez Tchap v2.3.0 sur votre appareil.
+- Vérifiez la version de votre application en vous rendant dans le menu “Paramètres utilisateur” en haut à gauche de l’écran puis en scrollant vers la partie “À propos”.
+
+
+<img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221583838-479e9f3b-0eef-43a1-9666-cd03fe975a3d.png">
+
+La gestion de la signature croisée et de la sauvegarde sécurisée se trouve dans la rubrique “Paramètres utilisateur/Sécurité”.
+
+Initialement, la signature croisée et la sauvegarde sécurisée ne sont pas activées. Elles sont donc configurables.
+
+
+<img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221583881-67e36af5-dcec-4dc5-bba7-50230683f927.png">
+
+### Activation de la signature croisée
+
+Le mot de passe de votre compte vous sera généralement demandé.
+
+### Activation de la sauvegarde sécurisée
+
+C’est à ce moment que la clef de sécurité vous sera présentée. Vous devez la sauvegarder de votre côté de manière sécurisée.
+
+# Test sur la beta Web 4.1.7
+
+Accès à la beta : 
+
+- Rendez-vous sur [https://www.tchap.gouv.fr/join-beta](https://www.tchap.gouv.fr/join-beta)
+- Vérifier la version en cliquant sur votre nom en haut à gauche, “Tous les paramètres” puis “Aide et à propos” puis dans la section “Versions”
+
+<img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221583937-a93beea0-d97b-4c80-b33e-4aed77090905.png">
+
+- La version pour le test est 4.1.7
+
+### Pour activer la sauvegarde des clés et la signature croisée sur web
+
+Note :
+
+- Vous allez avoir besoin de votre mot de passe pour initialisé la sauvegarde des clés et la signature croisée.
+- L’initialisation de la sauvegarde des clés et la signature croisée va se faire ensemble.
+- Vous allez devoir revérifier tous vos appareils (une seule vérification par appareil)
+
+2 solutions :
+
+- Soit vous passez par la popup qui vous le demande et vous suivez la procédure
+
+<img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221584004-8beb1e56-cf7a-4c6a-bd49-c8a9db9cb2b8.png">
+
+- Soit dans les paramètres dans la section “Sécurité et vie privée”
+
+<img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221585325-80d9a32c-68d6-425e-9a21-caf5b6533bf5.png">
