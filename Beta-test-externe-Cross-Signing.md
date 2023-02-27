@@ -1,5 +1,3 @@
-# Beta-test externe Cross-Signing
-
 # Objectifs du test
 
 Explication de la sauvegarde des clés et de la signature croisée
