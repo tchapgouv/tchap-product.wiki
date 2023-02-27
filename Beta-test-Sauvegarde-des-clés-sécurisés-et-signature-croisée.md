@@ -1,8 +1,6 @@
 # Objectifs du test
 
-Explication de la sauvegarde des clés et de la signature croisée
-
-### **La signature croisée**
+### La signature croisée
 
 Précédemment, lorsqu’un nouvel appareil était introduit par un utilisateur, chacun de ses appareils existants allait demander une authentification (via emoji) avec ce nouvel appareil.
 
