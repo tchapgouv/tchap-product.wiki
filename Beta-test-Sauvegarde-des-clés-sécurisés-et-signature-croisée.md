@@ -4,7 +4,7 @@
 
 Précédemment, lorsqu’un nouvel appareil était introduit par un utilisateur, chacun de ses appareils existants allait demander une authentification (via emoji) avec ce nouvel appareil.
 
-La signature croisée va permettre d’authentifier ce nouvel appareil avec un seul appareil ayant déjà activé la signature croisée. Ce nouvel appareil sera alors accepté par tous les autres appareils avec signature croisée de l’utilisateur.
+La signature croisée permet d’authentifier ce nouvel appareil avec un seul appareil ayant déjà activé la signature croisée. Ce nouvel appareil est alors accepté par tous les autres appareils avec signature croisée de l’utilisateur.
 
 Une fois mise en place, la signature croisée ne peut pas être supprimée.
 
@@ -14,11 +14,11 @@ La sauvegarde sécurisée est une zone de stockage sur le serveur qui conserve l
 
 Cette sauvegarde est protégée par une clef de sécurité qui doit être sauvegardée par l’utilisateur à l’activation de la sauvegarde sécurisée. Cette clef ne pourra pas être fournie ultérieurement par la plateforme Tchap. Seul l’utilisateur est en mesure de la fournir. Il faut donc faire particulièrement attention à bien sauvegarder cette clef lors de l’activation initiale de la sauvegarde sécurisée.
 
-Si l’utilisateur a perdu tous ces appareils et ne les a pas à disposition, il pourra utiliser cette clef de sécurité pour restaurer ces messages sur un nouvel appareil.
+Si l’utilisateur a perdu tous ses appareils, il pourra utiliser cette clef de sécurité pour restaurer ces messages sur un nouvel appareil.
 
 ### Objectif de ce test
 
-L’objectif de ce test est de vérifier la bonne migration des clients de messagerie Tchap depuis une version sans signature croisée ni sauvegarde sécurisée vers la nouvelle version gérant ces nouvelles fonctionnalités. Le but est d’avoir, après mise à jour des clients, une messagerie fonctionnelle pour l’utilisateur et de vérifier que les nouvelles fonctionnalités sont activées.
+L’objectif de ce test est de vérifier la bonne migration des clients de messagerie Tchap depuis une version sans signature croisée, ni sauvegarde sécurisée vers la nouvelle version gérant ces nouvelles fonctionnalités. Le but est d’avoir, après mise à jour des clients, une messagerie fonctionnelle pour l’utilisateur et de vérifier que les nouvelles fonctionnalités sont activées.
 
 # Recommandation avant de tester : sauvegarde des clés
 
