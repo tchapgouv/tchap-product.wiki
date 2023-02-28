@@ -97,8 +97,8 @@ Accès à la beta :
 
 Note :
 
-- Vous allez avoir besoin de votre mot de passe pour initialisé la sauvegarde des clés et la signature croisée.
-- L’initialisation de la sauvegarde des clés et la signature croisée va se faire ensemble.
+- Vous avez besoin de votre mot de passe pour initialiser la sauvegarde des clés et la signature croisée.
+- LLa sauvegarde des clés et la signature croisée s'active en même temps.
 - Vous allez devoir revérifier tous vos appareils (une seule vérification par appareil)
 
 2 solutions :
