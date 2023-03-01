@@ -1,5 +1,7 @@
 # Objectifs du test
 
+Ces deux fonctionnalités visent à réduire les irritants sur la perte des clefs de chiffrement. Grâce à la sauvegarde des clés vous pourrez retrouver vos messages sur un nouvel appareil mobile ou ordinateur même si vous n'avez plus votre ancien appareil. 
+
 ### La signature croisée
 
 Précédemment, lorsqu’un nouvel appareil était introduit par un utilisateur, chacun de ses appareils existants allait demander une authentification (via emoji) avec ce nouvel appareil.
