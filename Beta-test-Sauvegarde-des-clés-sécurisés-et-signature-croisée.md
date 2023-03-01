@@ -15,9 +15,9 @@ Une fois mise en place, la signature croisée ne peut pas être supprimée.
 
 La sauvegarde sécurisée est une zone de stockage sur le serveur qui conserve les clefs de chiffrement des messages.
 
-Cette sauvegarde est protégée par une clef de sécurité qui doit être sauvegardée par l’utilisateur à l’activation de la sauvegarde sécurisée. Cette clef ne pourra pas être fournie ultérieurement par la plateforme Tchap. Seul l’utilisateur est en mesure de la fournir. Il faut donc faire particulièrement attention à bien sauvegarder cette clef lors de l’activation initiale de la sauvegarde sécurisée.
+Cette sauvegarde est protégée par une [clé de récupération](https://github.com/tchapgouv/tchap-product/wiki/La-cl%C3%A9-de-r%C3%A9cup%C3%A9ration) qui doit être sauvegardée par l’utilisateur à l’activation de la sauvegarde sécurisée. Cette clef ne pourra pas être fournie ultérieurement par la plateforme Tchap. Seul l’utilisateur est en mesure de la fournir. Il faut donc faire particulièrement attention à bien sauvegarder cette clef lors de l’activation initiale de la sauvegarde sécurisée.
 
-Si l’utilisateur a perdu tous ses appareils, il pourra utiliser cette clef de sécurité pour restaurer ces messages sur un nouvel appareil.
+Si l’utilisateur a perdu tous ses appareils, il pourra utiliser cette [clé de récupération](https://github.com/tchapgouv/tchap-product/wiki/La-cl%C3%A9-de-r%C3%A9cup%C3%A9ration) pour restaurer ces messages sur un nouvel appareil.
 
 ### Objectif de ce test
 
@@ -25,7 +25,7 @@ L’objectif de ce test est de vérifier la bonne migration des clients de messa
 
 # Recommandation avant de tester : sauvegarde des clés
 
-Afin d’éviter toute perte de vos messages lors de cette phase de beta-test, il est impératif que vous commenciez par faire une sauvegarde de vos clefs de chiffrement pour pouvoir les refournir à votre client Tchap au besoin.
+Afin d’éviter toute perte de vos messages lors de cette phase de beta-test, il est impératif que vous commenciez par faire une sauvegarde de vos clefs Tchap pour pouvoir les refournir à votre client Tchap au besoin.
 
 # Test sur la beta Android 2.7.1
 
@@ -83,7 +83,7 @@ Le mot de passe de votre compte vous sera généralement demandé.
 
 ### Activation de la sauvegarde sécurisée
 
-C’est à ce moment que la clef de sécurité vous sera présentée. Vous devez la sauvegarder de votre côté de manière sécurisée.
+C’est à ce moment que la clé de récupération vous sera présentée. Vous devez la sauvegarder de votre côté de manière sécurisée.
 
 # Test sur la beta Web 4.1.7
 
@@ -96,7 +96,7 @@ Accès à la beta :
 
 - La version pour le test est 4.1.7
 
-### Pour activer la sauvegarde des clés et la signature croisée sur web
+### Pour activer la sauvegarde sécurisée et la signature croisée sur web
 
 Note :
 
