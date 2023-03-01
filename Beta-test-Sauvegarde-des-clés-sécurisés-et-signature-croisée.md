@@ -1,5 +1,5 @@
 
-`Ces deux fonctionnalités visent à réduire les irritants sur la perte des clefs de chiffrement. Grâce à la sauvegarde des clés vous pourrez retrouver vos messages sur un nouvel appareil mobile ou ordinateur même si vous n'avez plus votre ancien appareil. `
+> Ces deux fonctionnalités visent à réduire les irritants sur la perte des clefs de chiffrement. Grâce à la sauvegarde des clés vous pourrez retrouver vos messages sur un nouvel appareil mobile ou ordinateur même si vous n'avez plus votre ancien appareil.
 
 # Objectifs du test
 
