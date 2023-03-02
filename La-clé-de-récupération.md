@@ -1,6 +1,6 @@
-Pour pallier aux problèmes de verrouillage de messages, Tchap offre désormais une clé de récupération. Tchap étant une messagerie sécurisé, lorsque vous vous connectez à un nouvel appareil, vos messages sont verrouillés, grâce à cette unique clé pour pourrez déverrouiller vos messages très facilement.
+Pour pallier aux problèmes de verrouillage de messages, Tchap offre désormais une clé de récupération. Tchap étant une messagerie sécurisée, lorsque vous vous connectez à un nouvel appareil, vos messages sont verrouillés ; grâce à cette unique clé vous pourrez déverrouiller vos messages très facilement.
 
-A la création de votre compte Tchap, la clé de récupération vous a été remis. Si votre compte est ancien, vous pouvez activer la clé de récupération dans les paramètres de sécurité.
+A la création de votre compte Tchap, la clé de récupération vous a été remise. Si votre compte est ancien, vous pouvez activer la clé de récupération dans les paramètres de sécurité.
 
 Cette clé vous permet de récupérer vos messages si vous veniez à perdre votre appareil ou alors si vous vous déconnectez accidentellement de toutes vos sessions Tchap.
 
