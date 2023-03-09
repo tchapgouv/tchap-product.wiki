@@ -15,9 +15,9 @@ Une fois mise en place, la signature croisée ne peut pas être supprimée.
 
 La sauvegarde sécurisée est une zone de stockage sur le serveur qui conserve les clefs de chiffrement des messages.
 
-Cette sauvegarde est protégée par une [clé de récupération](https://github.com/tchapgouv/tchap-product/wiki/La-cl%C3%A9-de-r%C3%A9cup%C3%A9ration) qui doit être sauvegardée par l’utilisateur à l’activation de la sauvegarde sécurisée. Cette clef ne pourra pas être fournie ultérieurement par la plateforme Tchap. Seul l’utilisateur est en mesure de la fournir. Il faut donc faire particulièrement attention à bien sauvegarder cette clef lors de l’activation initiale de la sauvegarde sécurisée.
+Cette sauvegarde est protégée par un [code de récupération](https://github.com/tchapgouv/tchap-product/wiki/La-cl%C3%A9-de-r%C3%A9cup%C3%A9ration) qui doit être sauvegardé par l’utilisateur à l’activation de la sauvegarde sécurisée. Ce code ne pourra pas être fourni ultérieurement par la plateforme Tchap. Seul l’utilisateur est en mesure de le fournir. Il faut donc faire particulièrement attention à bien sauvegarder ce code lors de l’activation initiale de la sauvegarde sécurisée.
 
-Si l’utilisateur a perdu tous ses appareils, il pourra utiliser cette [clé de récupération](https://github.com/tchapgouv/tchap-product/wiki/La-cl%C3%A9-de-r%C3%A9cup%C3%A9ration) pour restaurer ces messages sur un nouvel appareil.
+Si l’utilisateur a perdu tous ses appareils, il pourra utiliser ce [code de récupération](https://github.com/tchapgouv/tchap-product/wiki/La-cl%C3%A9-de-r%C3%A9cup%C3%A9ration) pour restaurer ces messages sur un nouvel appareil.
 
 ### Objectif de ce test
 
@@ -83,7 +83,7 @@ Le mot de passe de votre compte vous sera généralement demandé.
 
 ### Activation de la sauvegarde sécurisée
 
-C’est à ce moment que la clé de récupération vous sera présentée. Vous devez la sauvegarder de votre côté de manière sécurisée.
+C’est à ce moment que le code de récupération vous sera présenté. Vous devez le sauvegarder de votre côté de manière sécurisée.
 
 # Test sur la beta Web 4.1.7
 
