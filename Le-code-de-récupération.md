@@ -4,7 +4,7 @@ A la création de votre compte Tchap, le code de récupération vous a été rem
 
 Ce code vous permet de récupérer vos messages si vous veniez à perdre votre appareil ou alors si vous vous déconnectez accidentellement de toutes vos sessions Tchap.
 
-![Capture d’écran 2023-03-01 à 16 04 15](https://user-images.githubusercontent.com/4077729/222185704-6d171a55-efc0-4364-b0d6-fd940b33f99b.png)
+<img width="618" alt="Capture d’écran 2023-03-16 à 14 48 46" src="https://user-images.githubusercontent.com/4077729/225637693-ba65dff2-2f5f-47ba-97db-3d7b7abd19b9.png">
 
 Le code de récupération est composé de 12 séries de 4 lettres et se présente comme suit (les espaces entre les mots sont facultatifs) 
 
