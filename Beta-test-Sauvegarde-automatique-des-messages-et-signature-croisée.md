@@ -1,5 +1,5 @@
 
-> Ces deux fonctionnalités visent à réduire les irritants sur la perte des clefs de chiffrement. Grâce à la sauvegarde des clés vous pourrez retrouver vos messages sur un nouvel appareil mobile ou ordinateur même si vous n'avez plus votre ancien appareil.
+> Ces deux fonctionnalités visent à réduire les irritants sur la perte des clefs de chiffrement. Grâce à la sauvegarde automatique des messages vous pourrez retrouver vos messages sur un nouvel appareil mobile ou ordinateur même si vous n'avez plus votre ancien appareil.
 
 # Objectifs du test
 
@@ -11,9 +11,9 @@ La signature croisée permet d’authentifier ce nouvel appareil avec un seul ap
 
 Une fois mise en place, la signature croisée ne peut pas être supprimée.
 
-### **Sauvegarde sécurisée**
+### **Sauvegarde automatique des messages**
 
-La sauvegarde sécurisée est une zone de stockage sur le serveur qui conserve les clefs de chiffrement des messages.
+La sauvegarde automatique des messages est une zone de stockage sur le serveur qui conserve les clefs de chiffrement des messages.
 
 Cette sauvegarde est protégée par un [code de récupération](https://github.com/tchapgouv/tchap-product/wiki/Le-code-de-r%C3%A9cup%C3%A9ration) qui doit être sauvegardé par l’utilisateur à l’activation de la sauvegarde sécurisée. Ce code ne pourra pas être fourni ultérieurement par la plateforme Tchap. Seul l’utilisateur est en mesure de le fournir. Il faut donc faire particulièrement attention à bien sauvegarder ce code lors de l’activation initiale de la sauvegarde sécurisée.
 
@@ -21,7 +21,7 @@ Si l’utilisateur a perdu tous ses appareils, il pourra utiliser ce [code de r�
 
 ### Objectif de ce test
 
-L’objectif de ce test est de vérifier la bonne migration des clients de messagerie Tchap depuis une version sans signature croisée, ni sauvegarde sécurisée vers la nouvelle version gérant ces nouvelles fonctionnalités. Le but est d’avoir, après mise à jour des clients, une messagerie fonctionnelle pour l’utilisateur et de vérifier que les nouvelles fonctionnalités sont activées.
+L’objectif de ce test est de vérifier la bonne migration des clients de messagerie Tchap depuis une version sans signature croisée ni sauvegarde automatique des messages vers la nouvelle version gérant ces nouvelles fonctionnalités. Le but est d’avoir, après mise à jour des clients, une messagerie fonctionnelle pour l’utilisateur et de vérifier que les nouvelles fonctionnalités sont activées.
 
 # Recommandation avant de tester : sauvegarde des clés
 
@@ -38,23 +38,23 @@ Rappel pour accéder à la beta Android
 
 <img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221583679-46785b46-5867-40be-9d8c-533dd4b579f3.jpg">
 
-La gestion de la signature croisée et de la sauvegarde sécurisée se trouve dans la rubrique “Paramètres/Sécurité et vie privée”. L'option de sauvegarde sécurisée n'est pas visible tant que la signature croisée n'est pas activée.
+La gestion de la signature croisée et de la sauvegarde automatique des messages se trouve dans la rubrique “Paramètres/Sécurité et vie privée”. L'option de sauvegarde automatique des messages n'est pas visible tant que la signature croisée n'est pas activée.
 
 
 <img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221583306-2d5007b3-b040-418c-8d39-174253bfbc1f.jpg">
 
-L’option de sauvegarde sécurisée n’est pas présente tant que la signature croisée n’est pas activée.
+L’option de sauvegarde automatique des messages n’est pas présente tant que la signature croisée n’est pas activée.
 
 ### Activation de la signature croisée
 
 Tapez sur “Signature croisée” pour démarrer l’activation de la signature croisée. Le mot de passe de votre compte vous sera généralement demandé.
 
-L’option de sauvegarde sécurisée devient alors visible.
+L’option de sauvegarde automatique des messages devient alors visible.
 
 
 <img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221583766-12ce9f1d-26d0-40e2-9ebc-e91dd57350cf.jpg">
 
-### Activation de la sauvegarde sécurisée
+### Activation de la sauvegarde automatique des messages
 
 C’est à ce moment que la clef de sécurité vous sera présentée. Vous devez la sauvegarder de votre côté de manière sécurisée.
 
@@ -70,9 +70,9 @@ L’accès à la version beta se fait via TestFlight avec le lien suivant : [htt
 
 <img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221583838-479e9f3b-0eef-43a1-9666-cd03fe975a3d.png">
 
-La gestion de la signature croisée et de la sauvegarde sécurisée se trouve dans la rubrique “Paramètres utilisateur/Sécurité”.
+La gestion de la signature croisée et de la sauvegarde automatique des messages se trouve dans la rubrique “Paramètres utilisateur/Sécurité”.
 
-Initialement, la signature croisée et la sauvegarde sécurisée ne sont pas activées. Elles sont donc configurables.
+Initialement, la signature croisée et la sauvegarde automatique des messages ne sont pas activées. Elles sont donc configurables.
 
 
 <img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221583881-67e36af5-dcec-4dc5-bba7-50230683f927.png">
@@ -96,12 +96,12 @@ Accès à la beta :
 
 - La version pour le test est 4.1.7
 
-### Pour activer la sauvegarde sécurisée et la signature croisée sur web
+### Pour activer la sauvegarde automatique des messages et la signature croisée sur web
 
 Note :
 
-- Vous avez besoin de votre mot de passe pour initialiser la sauvegarde des clés et la signature croisée.
-- La sauvegarde des clés et la signature croisée s'active en même temps.
+- Vous avez besoin de votre mot de passe pour initialiser la sauvegarde automatique des messages et la signature croisée.
+- La sauvegarde automatique des messages et la signature croisée s'active en même temps.
 - Vous allez devoir revérifier tous vos appareils (une seule vérification par appareil)
 
 2 solutions :
