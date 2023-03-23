@@ -101,7 +101,7 @@ Accès à la beta :
 Note :
 
 - Vous avez besoin de votre mot de passe pour initialiser la sauvegarde automatique des messages et la signature croisée.
-- La sauvegarde automatique des messages et la signature croisée s'active en même temps.
+- La sauvegarde automatique des messages et la signature croisée s'activent en même temps.
 - Vous allez devoir revérifier tous vos appareils (une seule vérification par appareil)
 
 2 solutions :
