@@ -15,7 +15,7 @@ Une fois mise en place, la signature croisée ne peut pas être supprimée.
 
 La sauvegarde automatique des messages est une zone de stockage sur le serveur qui conserve les clefs de chiffrement des messages.
 
-Cette sauvegarde est protégée par un [code de récupération](https://github.com/tchapgouv/tchap-product/wiki/Le-code-de-r%C3%A9cup%C3%A9ration) qui doit être sauvegardé par l’utilisateur à l’activation de la sauvegarde sécurisée. Ce code ne pourra pas être fourni ultérieurement par la plateforme Tchap. Seul l’utilisateur est en mesure de le fournir. Il faut donc faire particulièrement attention à bien sauvegarder ce code lors de l’activation initiale de la sauvegarde sécurisée.
+Cette sauvegarde est protégée par un [code de récupération](https://github.com/tchapgouv/tchap-product/wiki/Le-code-de-r%C3%A9cup%C3%A9ration) qui doit être sauvegardé par l’utilisateur à l’activation de la sauvegarde automatique des messages. Ce code ne pourra pas être fourni ultérieurement par la plateforme Tchap. Seul l’utilisateur est en mesure de le fournir. Il faut donc faire particulièrement attention à bien sauvegarder ce code lors de l’activation initiale de la sauvegarde automatique des messages.
 
 Si l’utilisateur a perdu tous ses appareils, il pourra utiliser ce [code de récupération](https://github.com/tchapgouv/tchap-product/wiki/Le-code-de-r%C3%A9cup%C3%A9ration) pour restaurer ces messages sur un nouvel appareil.
 
@@ -81,7 +81,7 @@ Initialement, la signature croisée et la sauvegarde automatique des messages ne
 
 Le mot de passe de votre compte vous sera généralement demandé.
 
-### Activation de la sauvegarde sécurisée
+### Activation de la sauvegarde automatique des messages
 
 C’est à ce moment que le code de récupération vous sera présenté. Vous devez le sauvegarder de votre côté de manière sécurisée.
 
