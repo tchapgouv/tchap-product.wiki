@@ -85,7 +85,7 @@ Le mot de passe de votre compte vous sera généralement demandé.
 
 C’est à ce moment que le code de récupération vous sera présenté. Vous devez le sauvegarder de votre côté de manière sécurisée.
 
-# Test sur la beta Web 4.1.7
+# Test sur la beta Web 4.2.0
 
 Accès à la beta : 
 
