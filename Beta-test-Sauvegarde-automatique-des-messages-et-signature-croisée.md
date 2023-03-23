@@ -110,6 +110,7 @@ Note :
 
 <img width="454" alt="Capture d’écran 2023-03-23 à 18 02 10" src="https://user-images.githubusercontent.com/6305268/227279940-6dbb6f66-abd2-418d-a824-86e13193ba8f.png">
 
+
 - Soit dans les paramètres dans la section “Sécurité et vie privée”
 
 <img width="862" alt="Capture d’écran 2023-03-23 à 18 02 34" src="https://user-images.githubusercontent.com/6305268/227280022-701f01c4-f4a9-43fc-9572-b80f5163866c.png">
