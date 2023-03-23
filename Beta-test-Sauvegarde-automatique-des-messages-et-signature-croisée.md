@@ -94,7 +94,7 @@ Accès à la beta :
 
 <img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221583937-a93beea0-d97b-4c80-b33e-4aed77090905.png">
 
-- La version pour le test est 4.1.7
+- La version pour le test est 4.2.0
 
 ### Pour activer la sauvegarde automatique des messages et la signature croisée sur web
 
