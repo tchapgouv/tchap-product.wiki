@@ -108,8 +108,8 @@ Note :
 
 - Soit vous passez par la popup qui vous le demande et vous suivez la procédure
 
-<img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221584004-8beb1e56-cf7a-4c6a-bd49-c8a9db9cb2b8.png">
+<img width="454" alt="Capture d’écran 2023-03-23 à 18 02 10" src="https://user-images.githubusercontent.com/6305268/227279940-6dbb6f66-abd2-418d-a824-86e13193ba8f.png">
 
 - Soit dans les paramètres dans la section “Sécurité et vie privée”
 
-<img width="50%" alt="" src="https://user-images.githubusercontent.com/18608158/221585325-80d9a32c-68d6-425e-9a21-caf5b6533bf5.png">
+<img width="862" alt="Capture d’écran 2023-03-23 à 18 02 34" src="https://user-images.githubusercontent.com/6305268/227280022-701f01c4-f4a9-43fc-9572-b80f5163866c.png">
