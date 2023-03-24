@@ -23,7 +23,7 @@ Si l’utilisateur a perdu tous ses appareils, il pourra utiliser ce [code de r�
 
 L’objectif de ce test est de vérifier la bonne migration des clients de messagerie Tchap depuis une version sans signature croisée ni sauvegarde automatique des messages vers la nouvelle version gérant ces nouvelles fonctionnalités. Le but est d’avoir, après mise à jour des clients, une messagerie fonctionnelle pour l’utilisateur et de vérifier que les nouvelles fonctionnalités sont activées.
 
-# Recommandation avant de tester : sauvegarde des clés
+# Recommandation avant de tester : sauvegarde des clés Tchap
 
 Afin d’éviter toute perte de vos messages lors de cette phase de beta-test, il est impératif que vous commenciez par faire une sauvegarde de vos clefs Tchap pour pouvoir les refournir à votre client Tchap au besoin.
 
