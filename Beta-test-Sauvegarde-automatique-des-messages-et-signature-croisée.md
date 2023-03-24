@@ -114,3 +114,8 @@ Note :
 - Soit dans les paramètres dans la section “Sécurité et vie privée”
 
 <img width="862" alt="Capture d’écran 2023-03-23 à 18 02 34" src="https://user-images.githubusercontent.com/6305268/227280022-701f01c4-f4a9-43fc-9572-b80f5163866c.png">
+
+Lorsque vous avez configuré la sauvegarde automatique, les parametres de sécurité doivent être similaire à ceux-ci : 
+![Capture d’écran 2023-03-23 à 18 14 26 copie](https://user-images.githubusercontent.com/4077729/227470997-21dfaed0-94c4-4174-b96b-5e1dbc97a39b.png)
+
+
