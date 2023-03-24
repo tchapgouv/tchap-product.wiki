@@ -6,4 +6,4 @@
 
 ## En test beta
 
-[Beta Test de la sauvegarde des clés sécurisés et de la signature croisée](Beta-test-Sauvegarde-des-clés-sécurisés-et-signature-croisée)
+[La sauvegarde automatique des messages](https://github.com/tchapgouv/tchap-product/wiki/Beta-test-Sauvegarde-automatique-des-messages-et-signature-crois%C3%A9e)
